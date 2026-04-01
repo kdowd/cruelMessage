@@ -12,7 +12,7 @@ void mySleep(const int sleepTime) { timer::sleep_for(chrono::milliseconds(sleepT
 
 void printMessage(const int speed)
 {
-    const string message = "Goodbye Cruel World!";
+    const string message = "Goodbye Cruel Cruel World!";
 
     for (int i = 0; i < message.length(); i++)
     {
